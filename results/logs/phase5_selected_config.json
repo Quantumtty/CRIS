@@ -1,0 +1,35 @@
+{
+  "cost_fn": 100.0,
+  "cost_fp": 1.0,
+  "risk_score_formula": "100 * calibrated_P(fraud)",
+  "candidates": {
+    "random_forest_balanced": {
+      "best_calibration": "isotonic",
+      "default_0.50_threshold": 0.5,
+      "max_f1_threshold": 0.28,
+      "cost_100to1_threshold": 0.01,
+      "low_burden_fp_le_10_threshold": 0.07
+    },
+    "rf_smote_0.1": {
+      "best_calibration": "isotonic",
+      "default_0.50_threshold": 0.5,
+      "max_f1_threshold": 0.41,
+      "cost_100to1_threshold": 0.02,
+      "low_burden_fp_le_10_threshold": 0.41
+    },
+    "stack_rf_xgb_svm_to_lr": {
+      "best_calibration": "platt_sigmoid",
+      "default_0.50_threshold": 0.5,
+      "max_f1_threshold": 0.37,
+      "cost_100to1_threshold": 0.01,
+      "low_burden_fp_le_10_threshold": 0.03
+    },
+    "xgboost_tuned": {
+      "best_calibration": "uncalibrated",
+      "default_0.50_threshold": 0.5,
+      "max_f1_threshold": 0.55,
+      "cost_100to1_threshold": 0.01,
+      "low_burden_fp_le_10_threshold": 0.55
+    }
+  }
+}

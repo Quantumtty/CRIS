@@ -1,0 +1,56 @@
+{
+  "cv": "StratifiedKFold(n_splits=3, shuffle=True, random_state=42)",
+  "features": "drop_time",
+  "svm_sampling": "RandomUnderSampler(sampling_strategy=0.1, random_state=42) -> 366 fraud + 3,660 legit (4,026 rows, 1:10 ratio)",
+  "models": {
+    "logreg_tuned": {
+      "cv_pr_auc_mean": 0.742133,
+      "best_params": {
+        "clf__class_weight": null,
+        "clf__C": 10.0
+      },
+      "fit_sec": 34.06
+    },
+    "decision_tree_tuned": {
+      "cv_pr_auc_mean": 0.731682,
+      "best_params": {
+        "clf__min_samples_leaf": 10,
+        "clf__max_depth": 7,
+        "clf__class_weight": null
+      },
+      "fit_sec": 152.85
+    },
+    "random_forest_tuned": {
+      "cv_pr_auc_mean": 0.839746,
+      "best_params": {
+        "clf__n_estimators": 100,
+        "clf__min_samples_leaf": 1,
+        "clf__max_features": "log2",
+        "clf__max_depth": 12,
+        "clf__class_weight": null
+      },
+      "fit_sec": 544.0
+    },
+    "xgboost_tuned": {
+      "cv_pr_auc_mean": 0.859338,
+      "best_params": {
+        "clf__subsample": 0.7,
+        "clf__scale_pos_weight": 10.0,
+        "clf__n_estimators": 200,
+        "clf__min_child_weight": 1,
+        "clf__max_depth": 6,
+        "clf__learning_rate": 0.05,
+        "clf__colsample_bytree": 0.85
+      },
+      "fit_sec": 166.77
+    },
+    "svm_rbf_rus_tuned": {
+      "cv_pr_auc_mean": 0.716465,
+      "best_params": {
+        "clf__gamma": 0.01,
+        "clf__C": 1.0
+      },
+      "fit_sec": 70.05
+    }
+  }
+}

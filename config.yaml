@@ -1,0 +1,30 @@
+seed: 42
+
+data:
+  raw_path: "data/raw/creditcard.csv"
+  deduplicate: true
+  time_col: "Time"
+  amount_col: "Amount"
+  target_col: "Class"
+
+split:
+  strategy: "chronological"
+  train_frac: 0.70
+  val_frac: 0.15
+  test_frac: 0.15
+  cv_folds: 5
+  cv_seeds: [42, 123, 456, 789, 1024]
+
+threshold:
+  min_precisions: [0.5, 0.8]
+  cost_fn: 100.0
+  cost_fp: 1.0
+  frozen: null
+
+paths:
+  results_dir: "results"
+  tables_dir: "results/tables"
+  figures_dir: "results/figures"
+  logs_dir: "results/logs"
+  predictions_dir: "results/predictions"
+  models_dir: "models"

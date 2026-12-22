@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and environment
+.vscode/
+.env
+*.log
+
+# Large raw dataset (exceeds GitHub 100 MB limit)
+data/raw/creditcard.csv
+
+# OS temporary files
+Thumbs.db
+.DS_Store
