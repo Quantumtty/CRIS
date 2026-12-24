@@ -22,7 +22,8 @@ Evaluated once on the sealed chronological test split (`42,559` transactions, `5
 ```
 CRIS/
   .streamlit/config.toml
-  app/app.py
+  app/app.py                       (5-tab workbench: Overview, Policy Lab, Single Check, Batch CSV, Diagnostics)
+  app/reports.py                   (self-contained HTML executive summary reports)
   data/raw/creditcard.csv          (ignored by Git)
   models/final/cris_bundle.joblib
   results/figures/
@@ -34,7 +35,6 @@ CRIS/
   tests/test_pipeline.py
   .gitignore
   config.yaml
-  logo.png
   pyrefly.toml
   README.md
   requirements.txt

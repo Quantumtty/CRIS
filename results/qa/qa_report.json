@@ -6,9 +6,9 @@
     "failed": 0
   },
   "performance": {
-    "single_row_ms": 74.95,
-    "batch_1000_sec": 0.181,
-    "throughput_rows_per_sec": 5520.6
+    "single_row_ms": 54.29,
+    "batch_1000_sec": 0.122,
+    "throughput_rows_per_sec": 8182.3
   },
   "tests": [
     {
@@ -17,7 +17,7 @@
       "status": "PASS",
       "expected": "All required keys & base models present",
       "actual": "All 12 keys present; model=stack_rf_xgb_svm_to_lr, thr_max_f1=0.37, thr_low=0.03",
-      "duration_ms": 683.66,
+      "duration_ms": 802.18,
       "error": ""
     },
     {
@@ -26,7 +26,7 @@
       "status": "PASS",
       "expected": "Valid bounds, tier, and safe recommendation",
       "actual": "prob=0.000284, score=0.03, tier=Low, flagged=False",
-      "duration_ms": 173.16,
+      "duration_ms": 130.29,
       "error": ""
     },
     {
@@ -35,7 +35,7 @@
       "status": "PASS",
       "expected": "flagged=True and risk_score > 37 at thr=0.37",
       "actual": "prob=0.915639, score=91.56, tier=High, flagged=True",
-      "duration_ms": 75.77,
+      "duration_ms": 58.37,
       "error": ""
     },
     {
@@ -44,7 +44,7 @@
       "status": "PASS",
       "expected": "TP=39, FP=3, FN=13, TN=42504, PR-AUC~0.7654",
       "actual": "TP=39, FP=3, FN=13, TN=42504, PR-AUC=0.7654",
-      "duration_ms": 1734.5,
+      "duration_ms": 1542.32,
       "error": ""
     },
     {
@@ -53,7 +53,7 @@
       "status": "PASS",
       "expected": "FP=14, Alert%~0.125%",
       "actual": "TP=39, FP=14, FN=13, TN=42493, Alert%=0.125%",
-      "duration_ms": 1776.23,
+      "duration_ms": 1770.79,
       "error": ""
     },
     {
@@ -62,7 +62,7 @@
       "status": "PASS",
       "expected": "60 rows scored & exported",
       "actual": "Saved 60 rows to qa_mixed_batch_scored.csv; flagged=8",
-      "duration_ms": 95.2,
+      "duration_ms": 87.55,
       "error": ""
     },
     {
@@ -71,7 +71,7 @@
       "status": "PASS",
       "expected": "Graceful empty result or explicit ValueError",
       "actual": "Raised explicit ValueError: Feature column 'V1' must be numeric.",
-      "duration_ms": 2.6,
+      "duration_ms": 1.87,
       "error": ""
     },
     {
@@ -80,7 +80,7 @@
       "status": "PASS",
       "expected": "Raise ValueError",
       "actual": "Rejected cleanly with ValueError",
-      "duration_ms": 1.19,
+      "duration_ms": 1.07,
       "error": ""
     },
     {
@@ -89,7 +89,7 @@
       "status": "PASS",
       "expected": "Ignored without leakage",
       "actual": "Extra Time/Class columns ignored with identical prediction",
-      "duration_ms": 124.7,
+      "duration_ms": 126.5,
       "error": ""
     },
     {
@@ -98,7 +98,7 @@
       "status": "PASS",
       "expected": "Raise ValueError",
       "actual": "Rejected cleanly with ValueError",
-      "duration_ms": 3.81,
+      "duration_ms": 3.33,
       "error": ""
     },
     {
@@ -107,7 +107,7 @@
       "status": "PASS",
       "expected": "Reject cleanly",
       "actual": "Rejected cleanly with ValueError",
-      "duration_ms": 10.96,
+      "duration_ms": 10.0,
       "error": ""
     },
     {
@@ -116,7 +116,7 @@
       "status": "PASS",
       "expected": "Raise ValueError",
       "actual": "Rejected cleanly with ValueError",
-      "duration_ms": 3.33,
+      "duration_ms": 2.27,
       "error": ""
     },
     {
@@ -125,7 +125,7 @@
       "status": "PASS",
       "expected": "Bounded [0,100], no NaN",
       "actual": "scores=[0.03, 0.72]",
-      "duration_ms": 72.31,
+      "duration_ms": 58.97,
       "error": ""
     },
     {
@@ -134,7 +134,7 @@
       "status": "PASS",
       "expected": "Exact equality (atol=1e-12)",
       "actual": "Exact match (atol=1e-12) across 500 rows",
-      "duration_ms": 235.28,
+      "duration_ms": 202.14,
       "error": ""
     },
     {
@@ -142,8 +142,8 @@
       "category": "Performance",
       "status": "PASS",
       "expected": "Single-row & 1,000-row benchmark",
-      "actual": "single=74.9ms, batch_1000=0.181s (5520.6 rows/s)",
-      "duration_ms": 256.45,
+      "actual": "single=54.3ms, batch_1000=0.122s (8182.3 rows/s)",
+      "duration_ms": 176.75,
       "error": ""
     },
     {
@@ -152,7 +152,7 @@
       "status": "PASS",
       "expected": "10 valid non-NaN SHAP features",
       "actual": "Fraud top=V14 (4.319), Legit top=V4 (-2.435)",
-      "duration_ms": 344.48,
+      "duration_ms": 227.26,
       "error": ""
     },
     {
@@ -161,7 +161,7 @@
       "status": "PASS",
       "expected": "Syntax & imports valid",
       "actual": "py_compile OK & streamlit import OK",
-      "duration_ms": 1056.14,
+      "duration_ms": 942.44,
       "error": ""
     }
   ]
